@@ -1,0 +1,10 @@
+DIST MAT READ 658378
+got dists of size: 658378
+DONE FOR SIZE 1147
+distance matrix with 1147 points
+value range: [-1148,295.911]
+DIST MAT READ 658378
+got dists of size: 658378
+DONE FOR SIZE 1147
+subfiltration distance matrix with 1147 points
+subfiltration value range: [-1148,295.911]
